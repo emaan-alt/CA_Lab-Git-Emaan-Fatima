@@ -1,0 +1,1 @@
+-wto "809b9219559f4bd994e785c0057b1195" --incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "unisims_ver" -L "unimacro_ver" -L "secureip" --snapshot "tb_Fibonacci_behav" "xil_defaultlib.tb_Fibonacci" "xil_defaultlib.glbl" -log "elaborate.log" 
